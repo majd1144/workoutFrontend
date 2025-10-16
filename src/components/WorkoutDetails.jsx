@@ -4,7 +4,7 @@ import { MdDelete } from "react-icons/md";
 
 
 const WorkoutDetails = ({ workout, show, setShow }) => {
-  const users= JSON.parse(localStorage.getItem('users'))
+  const users= JSON.parse(localStorage.getItem('user'))
     const handleClick = async () => {
         const response = await ax.delete(import.meta.env.VITE_URI + '/api/workouts/' + workout._id,{
             headers:{
